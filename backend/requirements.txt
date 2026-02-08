@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pyjwt[cryptography]
+asyncpg
+pydantic-settings
+python-dotenv
+passlib[bcrypt]
+python-multipart
+# AI and Database
+# cohere  <- Removed
+google-generativeai
+aiosqlite
+email-validator
+pydantic[email]
